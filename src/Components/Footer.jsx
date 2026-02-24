@@ -10,7 +10,7 @@ const Footer = () => {
                     <a href="#contact" className="footer-link">Contact Us</a>
                 </div>
                 <div className="footer-copyright">
-                    <p>&copy; 2024 PLP Store. All rights reserved.</p>
+                    <p>&copy; 2026 PLP Store. All rights reserved.</p>
                 </div>
             </div>
         </footer>

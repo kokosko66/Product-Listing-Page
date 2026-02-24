@@ -7,7 +7,6 @@ const Filter = ({ products, onFilterChange }) => {
     // Get unique colors from products
     const availableColors = [...new Set(products.map(p => p.color))]
     
-    // Calculate min and max prices
     const prices = products.map(p => p.price)
     const minPrice = prices.length > 0 ? Math.min(...prices) : 0
     const maxPrice = prices.length > 0 ? Math.max(...prices) : 5000
